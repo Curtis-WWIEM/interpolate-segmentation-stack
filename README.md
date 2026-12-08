@@ -1,4 +1,4 @@
-# Binary TIFF Stack Interpolator
+# Interpolate segmentation stack
 
 **Author:** Evan Troendle  
 **Purpose:** Interpolate between consecutive binary image slices in a multi-page TIFF stack using signed distance transforms.
@@ -15,7 +15,7 @@
 Clone or download the repository:
 
 ```bash
-git clone https://github.com/Curtis-WWIEM/binary-tiff-stack-interpolator.git
+git clone https://github.com/Curtis-WWIEM/iterpolate-segmentation-stack.git
 ```
 Requires MATLAB with the Image Processing Toolbox™.
 
